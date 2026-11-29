@@ -41,3 +41,16 @@ Repository Settings → Pages → Deploy from a branch → `main` / `/(root)` �
 - 참고: [반다이 — HGUC GP02A 사이살리스](https://manual.bandai-hobby.net/menus/detail/898), [GP02A MLRS 사양](https://manual.bandai-hobby.net/menus/detail/260), [HGUC GP03 덴드로비움](https://manual.bandai-hobby.net/menus/detail/870), [MG GP03S 스테이멘](https://manual.bandai-hobby.net/menus/detail/811)
 - 참고: [건담 공식 — 《0083》 OVA 줄거리](https://gundam-official.com/series/0083)
 - 저작권이 있는 공식 기체 이미지는 복제하지 않고 공식 자료 링크를 제공한다.
+
+
+## 이번 데이터 보강 (U.C. 0079 — 《0080 포켓 속의 전쟁》)
+- 기존에 U.C.0080.01로 표기했던 《0080 포켓 속의 전쟁》 사건은 반다이남코 필름웍스 공식 작품 소개가 배경을 U.C.0079년 12월로 명시하므로 U.C.0079.12로 정정했다. 정확한 일자와 아 바오아 쿠 공방전과의 세부 선후관계는 미확정으로 표시한다.
+- 사건명을 '사이드6 리아 콜로니 전투 / 루비콘 작전'으로 정리하고, 지구연방군·지온공국군 사이클롭스대 및 알렉스·캠퍼·자쿠 II를 연결했다.
+- RX-78NT-1 알렉스 도감 항목을 추가했다. 형식번호, 두부 높이 18.0m, 본체 중량 40.0t, 출력 1,420kW, 자세 제어 버니어 19기, 루나 티타늄 합금, 무장과 초밤 아머 정보를 반다이 공식 웹 취급설명서에서 확인했다. 설명서에 없는 전비 중량·총 추력은 미기재.
+- MS-18E 캠퍼 항목을 추가했다. 형식번호와 《0080》 작품 분류는 반다이 공식 제품 페이지로 확인했으며, 개발 주체·수치 제원·세부 무장은 공개 자료에서 교차 확인하지 못해 미확정으로 남겼다.
+- 사이클롭스대를 지온공국군 특무부대로 세력 데이터에 추가했다.
+- 참고: [반다이남코 필름웍스 EYE — 《0080 포켓 속의 전쟁》 공식 작품 소개](https://www.bnfw.co.jp/eye/works/59/)
+- 참고: [반다이 — RX-78NT-1 공식 웹 취급설명서](https://manual.bandai-hobby.net/pdf/243.pdf)
+- 참고: [반다이 — MG 1/100 MS-18E 켐퍼](https://manual.bandai-hobby.net/menus/detail/449)
+- 참고: [BS11 — 《0080 포켓 속의 전쟁》 각 화 소개](https://www.bs11.jp/anime/g-1/)
+- 공식 설명서·상품 페이지의 이미지나 설명문을 복제하지 않고, 검증 가능한 사실 요약과 원문 링크만 추가한다.
